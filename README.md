@@ -8,7 +8,7 @@ An Emacs package that runs a [mongosh](https://www.mongodb.com/docs/mongodb-shel
 - Connect to named MongoDB instances stored in `authinfo` file with `M-x mongo-shell-connect`
 - Send arbitrary queries to the running shell with `mongo-shell-send`
 - Evaluate queries synchronously and capture their output via `mongo-shell-eval-sync`
-- **org-babel integration** - execute `#+begin_src mongosh :results output :wrap src mongo-shell` source blocks in Org mode and see results inline
+- **org-babel integration** - execute source blocks with Mongo queries in Org mode and see results inline
 
 ## Requirements
 
